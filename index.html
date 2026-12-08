@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0" />
+    <title>Petify</title>
+    <link rel="icon" type="image/png" sizes="512x512" href="./petify-favicon-v1.png" />
+    <meta
+      name="description"
+      content="Petify conecta ONGs, protetores e famílias para a adoção responsável e ajuda a reunir animais perdidos e encontrados com correspondências inteligentes." />
+    <meta name="theme-color" content="#FBF6EE" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="./src/plain/site.css?v=25" />
+  </head>
+
+  <body>
+    <div id="root"></div>
+    <script src="./platform-config.js"></script>
+    <script src="./src/plain/maps.js?v=21"></script>
+    <script src="./src/plain/vendor/qrcode.js"></script>
+        <script type="importmap">
+      {
+        "imports": {
+          "@trpc/client": "https://cdn.jsdelivr.net/npm/@trpc/client@11.6.0/+esm",
+          "superjson": "https://cdn.jsdelivr.net/npm/superjson@1.13.3/+esm",
+          "@shared/const": "/src/shared/const.js"
+        }
+      }
+    </script>
+    <script>
+      const entry = document.createElement("script");
+      if (location.protocol === "file:") {
+        entry.src = "./src/plain/file-demo.js?v=31";
+      } else {
+        entry.type = "module";
+        entry.src = "./src/plain/app.js";
+      }
+      document.body.append(entry);
+    </script>
+
+  </body>
+
+</html>

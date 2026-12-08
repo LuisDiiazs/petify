@@ -1,0 +1,20 @@
+{"routes":[
+  {"path":"/","title":"Petify — adoção responsável"},
+  {"path":"/adotar","title":"Catálogo de adoção"},
+  {"path":"/campanhas","title":"Campanhas solidárias"},
+  {"path":"/admin","title":"Administração global"},
+  {"path":"/animais/:id","title":"Animal"},
+  {"path":"/perdidos","title":"Perdidos e encontrados"},
+  {"path":"/perdidos/:id","title":"Registro de perdido ou encontrado"},
+  {"path":"/entrar","title":"Entrar"},
+  {"path":"/acompanhar","title":"Acompanhar solicitação"},
+  {"path":"/minha-conta","title":"Meus cartazes e correspondências"},
+  {"path":"/ong/comecar","title":"Criar organização"},
+  {"path":"/ong","title":"Visão geral da ONG"},
+  {"path":"/ong/animais","title":"Animais da ONG"},
+  {"path":"/ong/solicitacoes","title":"Solicitações de adoção"},
+  {"path":"/ong/equipe","title":"Equipe"},
+  {"path":"/ong/dashboard","title":"Dashboard da organização"},
+  {"path":"/ong/relatorios","title":"Relatórios"},
+  {"path":"/ong/campanhas","title":"Campanhas de doação"}
+]}
