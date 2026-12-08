@@ -21,7 +21,6 @@ function routeParams(url) {
   const params = Object.fromEntries(url.searchParams.entries());
   const match = url.pathname.match(/^\/(?:animais|perdidos)\/(\d+)\/?$/);
   if (match) params.id = match[1];
-  if (request) params.id = request[1];
   return params;
 }
 

@@ -299,9 +299,6 @@
   }
 
   function pageContent(path, params) {
-    if (path.startsWith("/ong") || path === "/cadastrar-animal") {
-      return `<section class="container page-section"><h1>Página não encontrada</h1><p>Esta área não está disponível.</p>${routeLink("/", "Voltar ao início", "btn")}</section>`;
-    }
     if (path === "/ong") {
       const user = currentUser();
       if (!user) {

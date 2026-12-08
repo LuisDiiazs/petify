@@ -35,13 +35,10 @@
       }
     </script>
     <script>
+      // O site é 100% estático (dados em localStorage + rotas por hash), então
+      // carrega o mesmo app tanto abrindo o arquivo local quanto no GitHub Pages.
       const entry = document.createElement("script");
-      if (location.protocol === "file:") {
-        entry.src = "./src/plain/file-demo.js?v=31";
-      } else {
-        entry.type = "module";
-        entry.src = "./src/plain/app.js";
-      }
+      entry.src = "./src/plain/file-demo.js?v=33";
       document.body.append(entry);
     </script>
 
